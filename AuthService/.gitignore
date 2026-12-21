@@ -4,5 +4,5 @@
 # Ignore Gradle build output directory
 build
 
-# Ignore Kotlin plugin data
-.kotlin
+# Local MySQL credentials
+/app/src/main/resources/application.properties
