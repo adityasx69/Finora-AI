@@ -1,4 +1,4 @@
-package org.example.response;
+package authservice.response;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;
@@ -10,6 +10,7 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @Builder
 public class JwtResponseDTO {
+
     private String accessToken;
     private String token;
 }
