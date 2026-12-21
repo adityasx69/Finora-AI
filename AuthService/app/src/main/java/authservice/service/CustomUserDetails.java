@@ -1,7 +1,7 @@
-package org.example.services;
+package authservice.service;
 
-import org.example.entities.UserInfo;
-import org.example.entities.UserRole;
+import authservice.entities.UserInfo;
+import authservice.entities.UserRole;
 import org.springframework.security.core.GrantedAuthority;
 import org.springframework.security.core.authority.SimpleGrantedAuthority;
 import org.springframework.security.core.userdetails.UserDetails;
@@ -10,19 +10,20 @@ import java.util.ArrayList;
 import java.util.Collection;
 import java.util.List;
 
-public class CustomUserDetails extends UserInfo implements UserDetails {
+public class CustomUserDetails extends UserInfo
+        implements UserDetails
+{
 
     private String username;
     private String password;
-
     Collection<? extends GrantedAuthority> authorities;
 
     public CustomUserDetails(UserInfo byUsername) {
-        this.username = byUsername.getUserName();
-        this.password = byUsername.getPassword();
+        this.username = byUsername.getUsername();
+        this.password= byUsername.getPassword();
         List<GrantedAuthority> auths = new ArrayList<>();
 
-        for(UserRole role : byUsername.getRoles()) {
+        for(UserRole role : byUsername.getRoles()){
             auths.add(new SimpleGrantedAuthority(role.getName().toUpperCase()));
         }
         this.authorities = auths;
@@ -34,12 +35,12 @@ public class CustomUserDetails extends UserInfo implements UserDetails {
     }
 
     @Override
-    public String getPassword(){
+    public String getPassword() {
         return password;
     }
 
     @Override
-    public String getUsername(){
+    public String getUsername() {
         return username;
     }
 
@@ -62,5 +63,4 @@ public class CustomUserDetails extends UserInfo implements UserDetails {
     public boolean isEnabled() {
         return true;
     }
-
 }
