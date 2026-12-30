@@ -1,12 +1,27 @@
 package dev.finora_ai.userservice.deserializer;
+
 import com.fasterxml.jackson.databind.ObjectMapper;
 import dev.finora_ai.userservice.entities.UserInfoDto;
 import org.apache.kafka.common.serialization.Deserializer;
-import org.apache.kafka.common.errors.SerializationException;
-public class UserInfoDeserializer implements Deserializer<UserInfoDto> {
-    public UserInfoDto deserialize(String topic, byte[] data) {
-        if (data == null) return null;
-        try { return new ObjectMapper().readValue(data, UserInfoDto.class); }
-        catch (Exception e) { throw new SerializationException("Invalid user event", e); }
+
+import java.util.Map;
+
+public class UserInfoDeserializer implements Deserializer<UserInfoDto>
+{
+    @Override public void close() {
+    }
+    @Override public void configure(Map<String, ?> arg0, boolean arg1) {
+    }
+
+    @Override
+    public UserInfoDto deserialize(String arg0, byte[] arg1) {
+        ObjectMapper mapper = new ObjectMapper();
+        UserInfoDto user = null;
+        try {
+            user = mapper.readValue(arg1, UserInfoDto.class);
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+        return user;
     }
 }

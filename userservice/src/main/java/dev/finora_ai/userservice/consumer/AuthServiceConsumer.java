@@ -22,7 +22,13 @@ public class AuthServiceConsumer
 
     @KafkaListener(topics = "${spring.kafka.topic-json.name}", groupId = "${spring.kafka.consumer.group-id}")
     public void listen(UserInfoDto eventData) {
-        userService.createOrUpdateUser(eventData);
+        try{
+            // Todo: Make it transactional, to handle idempotency and validate email, phoneNumber etc
+            userService.createOrUpdateUser(eventData);
+        }catch(Exception ex){
+            ex.printStackTrace();
+            System.out.println("AuthServiceConsumer: Exception is thrown while consuming kafka event");
+        }
     }
 
 }
