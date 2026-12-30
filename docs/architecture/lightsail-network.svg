@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img" aria-label="Infrastructure &amp; Deployment Topology">
+  <title>Infrastructure &amp; Deployment Topology</title>
+  <desc>Env-driven services run via Docker Compose or locally against MySQL and Kafka on AWS Lightsail</desc>
+  <defs>
+    <marker id="a_059669" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#059669"/></marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="318" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="34" y="38" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#0F172A" text-anchor="start">Infrastructure &amp; Deployment Topology</text>
+  <text x="34" y="57" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">Env-driven services run via Docker Compose or locally against MySQL and Kafka on AWS Lightsail</text>
+  <rect x="36" y="108" width="252" height="152" rx="12" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.6"/>
+  <text x="162.0" y="172.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="middle">Services (Java 21)</text>
+  <text x="162.0" y="190.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.3" font-weight="400" fill="#475569" text-anchor="middle">AuthService :9898</text>
+  <text x="162.0" y="206.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.8" font-weight="400" fill="#64748B" text-anchor="middle">UserService :9810</text>
+  <rect x="354" y="132" width="236" height="104" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.6"/>
+  <text x="472.0" y="172.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#047857" text-anchor="middle">Env Vars / SSH Tunnel</text>
+  <text x="472.0" y="190.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.3" font-weight="400" fill="#475569" text-anchor="middle">No hardcoded host or secrets</text>
+  <text x="472.0" y="206.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#64748B" text-anchor="middle">Forwards :3306 &amp; :9092</text>
+  <rect x="656" y="108" width="268" height="152" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.6" stroke-dasharray="6,4"/>
+  <text x="790.0" y="172.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#6D28D9" text-anchor="middle">AWS Lightsail (Ubuntu)</text>
+  <text x="790.0" y="190.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.3" font-weight="400" fill="#475569" text-anchor="middle">MySQL :3306 · Kafka :9092</text>
+  <text x="790.0" y="206.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#64748B" text-anchor="middle">External infra (outside repo)</text>
+  <path d="M 288,184 L 354,184" fill="none" stroke="#059669" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a_059669)"/>
+  <path d="M 590,184 L 656,184" fill="none" stroke="#059669" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a_059669)"/>
+</svg>

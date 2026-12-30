@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-label="Database Entity-Relationship Diagram">
+  <title>Database Entity-Relationship Diagram</title>
+  <desc>Two separate MySQL schemas — logical link via Kafka user_id with no cross-schema foreign key</desc>
+  <defs>
+    <marker id="a_7C3AED" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#7C3AED"/></marker>
+    <marker id="a_D97706" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#D97706"/></marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="438" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="34" y="38" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#0F172A" text-anchor="start">Database Entity-Relationship Diagram</text>
+  <text x="34" y="57" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">Two separate MySQL schemas — logical link via Kafka user_id with no cross-schema foreign key</text>
+  <rect x="36" y="108" width="608" height="302" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.2"/>
+  <text x="52" y="130" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#6D28D9" text-anchor="start">SCHEMA: authservice</text>
+  <rect x="56" y="142" width="248" height="112" rx="10" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5"/>
+  <rect x="56.8" y="142.8" width="246.4" height="32" rx="9" fill="#CCFBF1"/>
+  <rect x="56.8" y="162" width="246.4" height="12.8" fill="#CCFBF1"/>
+  <line x1="56" y1="174" x2="304" y2="174" stroke="#0F766E" stroke-width="1" opacity="0.4"/>
+  <text x="70" y="163" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#0F766E" text-anchor="start">users</text>
+  <text x="69" y="194" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="700" fill="#B45309" text-anchor="start">PK</text>
+  <text x="110" y="194" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#0F172A" text-anchor="start">user_id</text>
+  <text x="292" y="194" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="400" fill="#64748B" text-anchor="end">VARCHAR(255)</text>
+  <text x="110" y="218" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#0F172A" text-anchor="start">username</text>
+  <text x="292" y="218" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="400" fill="#64748B" text-anchor="end">VARCHAR(255)</text>
+  <text x="110" y="242" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#0F172A" text-anchor="start">password</text>
+  <text x="292" y="242" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="400" fill="#64748B" text-anchor="end">VARCHAR(255)</text>
+  <rect x="376" y="142" width="248" height="136" rx="10" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5"/>
+  <rect x="376.8" y="142.8" width="246.4" height="32" rx="9" fill="#CCFBF1"/>
+  <rect x="376.8" y="162" width="246.4" height="12.8" fill="#CCFBF1"/>
+  <line x1="376" y1="174" x2="624" y2="174" stroke="#0F766E" stroke-width="1" opacity="0.4"/>
+  <text x="390" y="163" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#0F766E" text-anchor="start">tokens</text>
+  <text x="389" y="194" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="700" fill="#B45309" text-anchor="start">PK</text>
+  <text x="430" y="194" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#0F172A" text-anchor="start">id</text>
+  <text x="612" y="194" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="400" fill="#64748B" text-anchor="end">INT AUTO_INC</text>
+  <text x="389" y="218" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="700" fill="#1D4ED8" text-anchor="start">FK</text>
+  <text x="430" y="218" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#0F172A" text-anchor="start">user_id</text>
+  <text x="612" y="218" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="400" fill="#64748B" text-anchor="end">VARCHAR(255)</text>
+  <text x="430" y="242" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#0F172A" text-anchor="start">token</text>
+  <text x="612" y="242" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="400" fill="#64748B" text-anchor="end">VARCHAR(255)</text>
+  <text x="430" y="266" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#0F172A" text-anchor="start">expiry_date</text>
+  <text x="612" y="266" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="400" fill="#64748B" text-anchor="end">DATETIME(6)</text>
+  <rect x="56" y="294" width="248" height="88" rx="10" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.5"/>
+  <rect x="56.8" y="294.8" width="246.4" height="32" rx="9" fill="#EDE9FE"/>
+  <rect x="56.8" y="314" width="246.4" height="12.8" fill="#EDE9FE"/>
+  <line x1="56" y1="326" x2="304" y2="326" stroke="#7C3AED" stroke-width="1" opacity="0.4"/>
+  <text x="70" y="315" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#6D28D9" text-anchor="start">users_roles</text>
+  <text x="69" y="346" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="700" fill="#B45309" text-anchor="start">PK,FK</text>
+  <text x="110" y="346" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#0F172A" text-anchor="start">user_id</text>
+  <text x="292" y="346" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="400" fill="#64748B" text-anchor="end">VARCHAR(255)</text>
+  <text x="69" y="370" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="700" fill="#B45309" text-anchor="start">PK,FK</text>
+  <text x="110" y="370" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#0F172A" text-anchor="start">role_id</text>
+  <text x="292" y="370" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="400" fill="#64748B" text-anchor="end">BIGINT</text>
+  <rect x="376" y="294" width="248" height="88" rx="10" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5"/>
+  <rect x="376.8" y="294.8" width="246.4" height="32" rx="9" fill="#CCFBF1"/>
+  <rect x="376.8" y="314" width="246.4" height="12.8" fill="#CCFBF1"/>
+  <line x1="376" y1="326" x2="624" y2="326" stroke="#0F766E" stroke-width="1" opacity="0.4"/>
+  <text x="390" y="315" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#0F766E" text-anchor="start">roles</text>
+  <text x="389" y="346" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="700" fill="#B45309" text-anchor="start">PK</text>
+  <text x="430" y="346" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#0F172A" text-anchor="start">role_id</text>
+  <text x="612" y="346" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="400" fill="#64748B" text-anchor="end">BIGINT AUTO</text>
+  <text x="430" y="370" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#0F172A" text-anchor="start">name</text>
+  <text x="612" y="370" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="400" fill="#64748B" text-anchor="end">VARCHAR(255)</text>
+  <path d="M 304,186 L 376,186" fill="none" stroke="#7C3AED" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="313.84" y="168" width="52.32000000000001" height="15" rx="4" fill="#FFFFFF" opacity="0.96"/>
+  <text x="340" y="178" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="600" fill="#7C3AED" text-anchor="middle">1 : 0..*</text>
+  <path d="M 180,254 L 180,294" fill="none" stroke="#7C3AED" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="153.84" y="268" width="52.32000000000001" height="15" rx="4" fill="#FFFFFF" opacity="0.96"/>
+  <text x="180" y="278" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="600" fill="#7C3AED" text-anchor="middle">1 : 0..*</text>
+  <path d="M 304,338 L 376,338" fill="none" stroke="#7C3AED" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="313.84" y="320" width="52.32000000000001" height="15" rx="4" fill="#FFFFFF" opacity="0.96"/>
+  <text x="340" y="330" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="600" fill="#7C3AED" text-anchor="middle">0..* : 1</text>
+  <rect x="672" y="108" width="256" height="302" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.2"/>
+  <text x="688" y="130" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#1D4ED8" text-anchor="start">SCHEMA: userservice</text>
+  <rect x="688" y="142" width="224" height="184" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+  <rect x="688.8" y="142.8" width="222.4" height="32" rx="9" fill="#DBEAFE"/>
+  <rect x="688.8" y="162" width="222.4" height="12.8" fill="#DBEAFE"/>
+  <line x1="688" y1="174" x2="912" y2="174" stroke="#2563EB" stroke-width="1" opacity="0.4"/>
+  <text x="702" y="163" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#1D4ED8" text-anchor="start">users</text>
+  <text x="701" y="194" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="700" fill="#B45309" text-anchor="start">PK</text>
+  <text x="742" y="194" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#0F172A" text-anchor="start">user_id</text>
+  <text x="900" y="194" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="400" fill="#64748B" text-anchor="end">VARCHAR</text>
+  <text x="742" y="218" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#0F172A" text-anchor="start">first_name</text>
+  <text x="900" y="218" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="400" fill="#64748B" text-anchor="end">VARCHAR</text>
+  <text x="742" y="242" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#0F172A" text-anchor="start">last_name</text>
+  <text x="900" y="242" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="400" fill="#64748B" text-anchor="end">VARCHAR</text>
+  <text x="742" y="266" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#0F172A" text-anchor="start">phone_number</text>
+  <text x="900" y="266" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="400" fill="#64748B" text-anchor="end">BIGINT</text>
+  <text x="742" y="290" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#0F172A" text-anchor="start">email</text>
+  <text x="900" y="290" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="400" fill="#64748B" text-anchor="end">VARCHAR</text>
+  <text x="742" y="314" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#0F172A" text-anchor="start">profile_pic</text>
+  <text x="900" y="314" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="400" fill="#64748B" text-anchor="end">VARCHAR NULL</text>
+  <path d="M 180,142 L 180,88 L 850,88 L 850,142" fill="none" stroke="#D97706" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,4"/>
+  <rect x="421.22" y="80.5" width="187.56" height="15.5" rx="4" fill="#FFFBEB" opacity="0.96"/>
+  <text x="515" y="91" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#D97706" text-anchor="middle">logical user_id via Kafka (no FK)</text>
+</svg>

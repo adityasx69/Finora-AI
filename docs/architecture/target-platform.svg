@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-label="Target Microservices Vision">
+  <title>Target Microservices Vision</title>
+  <desc>Solid boxes are implemented on main; dashed boxes represent planned platform services</desc>
+  <defs>
+    <marker id="a_94A3B8" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#94A3B8"/></marker>
+    <marker id="a_D97706" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#D97706"/></marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="418" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="34" y="38" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#0F172A" text-anchor="start">Target Microservices Vision</text>
+  <text x="34" y="57" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">Solid boxes are implemented on main; dashed boxes represent planned platform services</text>
+  <rect x="240" y="88" width="480" height="56" rx="12" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="6,4"/>
+  <text x="480.0" y="112.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#334155" text-anchor="middle">API Gateway  (Planned)</text>
+  <text x="480.0" y="130.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">Routing · TLS · JWT Verification · Rate Limiting</text>
+  <rect x="40" y="178" width="205" height="64" rx="12" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="6,4"/>
+  <text x="142.5" y="206.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#334155" text-anchor="middle">Billing</text>
+  <text x="142.5" y="224.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">Invoices · Subscriptions</text>
+  <rect x="265" y="178" width="205" height="64" rx="12" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="6,4"/>
+  <text x="367.5" y="206.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#334155" text-anchor="middle">Ledger</text>
+  <text x="367.5" y="224.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">Double-entry accounting</text>
+  <rect x="490" y="178" width="205" height="64" rx="12" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="6,4"/>
+  <text x="592.5" y="206.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#334155" text-anchor="middle">Reporting</text>
+  <text x="592.5" y="224.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">Statements · Exports</text>
+  <rect x="715" y="178" width="205" height="64" rx="12" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="6,4"/>
+  <text x="817.5" y="206.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#334155" text-anchor="middle">AI Analytics</text>
+  <text x="817.5" y="224.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">Long-term insights</text>
+  <rect x="40" y="260" width="205" height="64" rx="12" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.6"/>
+  <text x="142.5" y="288.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F766E" text-anchor="middle">AuthService</text>
+  <text x="142.5" y="306.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">Implemented · :9898</text>
+  <rect x="265" y="260" width="205" height="64" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="367.5" y="288.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1D4ED8" text-anchor="middle">UserService</text>
+  <text x="367.5" y="306.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">Implemented · :9810</text>
+  <rect x="490" y="260" width="205" height="64" rx="12" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="6,4"/>
+  <text x="592.5" y="288.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#334155" text-anchor="middle">Notifications</text>
+  <text x="592.5" y="306.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">Planned · Email / Push</text>
+  <rect x="715" y="260" width="205" height="64" rx="12" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="6,4"/>
+  <text x="817.5" y="288.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#334155" text-anchor="middle">Templatization</text>
+  <text x="817.5" y="306.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">Planned · Templates</text>
+  <path d="M 350,144 L 350,160 L 142,160 L 142,178" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,4" marker-end="url(#a_94A3B8)"/>
+  <path d="M 430,144 L 430,160 L 367,160 L 367,178" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,4" marker-end="url(#a_94A3B8)"/>
+  <path d="M 530,144 L 530,160 L 592,160 L 592,178" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,4" marker-end="url(#a_94A3B8)"/>
+  <path d="M 610,144 L 610,160 L 817,160 L 817,178" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,4" marker-end="url(#a_94A3B8)"/>
+  <rect x="40" y="352" width="880" height="42" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.6"/>
+  <text x="480.0" y="377.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#B45309" text-anchor="middle">Apache Kafka Event Backbone  —  user_service (active) · domain topics (planned)</text>
+  <path d="M 142,324 L 142,352" fill="none" stroke="#D97706" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a_D97706)"/>
+  <path d="M 367,352 L 367,324" fill="none" stroke="#D97706" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a_D97706)"/>
+</svg>

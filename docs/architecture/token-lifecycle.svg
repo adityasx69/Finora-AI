@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 410" width="960" height="410" role="img" aria-label="JWT &amp; Refresh Token Lifecycle">
+  <title>JWT &amp; Refresh Token Lifecycle</title>
+  <desc>HS256 access tokens (100 min default) paired with DB-backed refresh UUIDs (100 min)</desc>
+  <defs>
+    <marker id="a_0F766E" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0F766E"/></marker>
+    <marker id="a_7C3AED" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#7C3AED"/></marker>
+    <marker id="a_2563EB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2563EB"/></marker>
+    <marker id="a_D97706" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#D97706"/></marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="408" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="34" y="38" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#0F172A" text-anchor="start">JWT &amp; Refresh Token Lifecycle</text>
+  <text x="34" y="57" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">HS256 access tokens (100 min default) paired with DB-backed refresh UUIDs (100 min)</text>
+  <rect x="54" y="86" width="152" height="40" rx="8" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.6"/>
+  <text x="130.0" y="110.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="middle">Client</text>
+  <line x1="130" y1="126" x2="130" y2="378" stroke="#CBD5E1" stroke-width="1.3" stroke-dasharray="4,4"/>
+  <rect x="389" y="86" width="152" height="40" rx="8" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.6"/>
+  <text x="465.0" y="110.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F766E" text-anchor="middle">AuthService</text>
+  <line x1="465" y1="126" x2="465" y2="378" stroke="#CBD5E1" stroke-width="1.3" stroke-dasharray="4,4"/>
+  <rect x="724" y="86" width="152" height="40" rx="8" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.6"/>
+  <text x="800.0" y="110.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#6D28D9" text-anchor="middle">Auth DB (tokens)</text>
+  <line x1="800" y1="126" x2="800" y2="378" stroke="#CBD5E1" stroke-width="1.3" stroke-dasharray="4,4"/>
+  <rect x="38" y="144" width="884" height="72" rx="12" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.2" stroke-dasharray="6,4"/>
+  <text x="54" y="166" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#0F766E" text-anchor="start">LOGIN</text>
+  <path d="M 130,178 L 465,178" fill="none" stroke="#0F766E" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a_0F766E)"/>
+  <rect x="201.512" y="159.6" width="190.97600000000003" height="15.4" rx="4" fill="#FFFFFF" opacity="0.96"/>
+  <text x="297" y="170" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#0F766E" text-anchor="middle">POST /auth/v1/login (BCrypt check)</text>
+  <path d="M 465,178 L 800,178" fill="none" stroke="#7C3AED" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a_7C3AED)"/>
+  <rect x="547.04" y="159.6" width="169.92000000000004" height="15.4" rx="4" fill="#FFFFFF" opacity="0.96"/>
+  <text x="632" y="170" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#7C3AED" text-anchor="middle">INSERT refresh UUID (+100 min)</text>
+  <path d="M 465,204 L 130,204" fill="none" stroke="#0F766E" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,4" marker-end="url(#a_0F766E)"/>
+  <rect x="242.05599999999998" y="186.8" width="109.888" height="15.2" rx="4" fill="#F0FDFA" opacity="0.96"/>
+  <text x="297" y="197" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.2" font-weight="600" fill="#0F766E" text-anchor="middle">200 OK · JWT + UUID</text>
+  <rect x="38" y="226" width="884" height="62" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.2" stroke-dasharray="6,4"/>
+  <text x="54" y="248" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#1D4ED8" text-anchor="start">PROTECTED CALL</text>
+  <path d="M 130,260 L 465,260" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a_2563EB)"/>
+  <rect x="206.77599999999998" y="241.6" width="180.44800000000004" height="15.4" rx="4" fill="#FFFFFF" opacity="0.96"/>
+  <text x="297" y="252" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#2563EB" text-anchor="middle">GET /auth/v1/ping (Bearer &lt;jwt&gt;)</text>
+  <path d="M 465,260 L 800,260" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a_2563EB)"/>
+  <rect x="552.304" y="241.6" width="159.39200000000002" height="15.4" rx="4" fill="#FFFFFF" opacity="0.96"/>
+  <text x="632" y="252" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#2563EB" text-anchor="middle">Verify token &amp; return userId</text>
+  <rect x="38" y="298" width="884" height="82" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="1.2" stroke-dasharray="6,4"/>
+  <text x="54" y="320" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#B45309" text-anchor="start">REFRESH</text>
+  <path d="M 130,332 L 465,332" fill="none" stroke="#D97706" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a_D97706)"/>
+  <rect x="196.248" y="313.6" width="201.50400000000005" height="15.4" rx="4" fill="#FFFFFF" opacity="0.96"/>
+  <text x="297" y="324" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#D97706" text-anchor="middle">POST /auth/v1/refreshToken { token }</text>
+  <path d="M 465,332 L 800,332" fill="none" stroke="#7C3AED" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a_7C3AED)"/>
+  <rect x="544.408" y="313.6" width="175.18400000000003" height="15.4" rx="4" fill="#FFFFFF" opacity="0.96"/>
+  <text x="632" y="324" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#7C3AED" text-anchor="middle">Lookup UUID (delete if expired)</text>
+  <path d="M 465,362 L 130,362" fill="none" stroke="#D97706" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,4" marker-end="url(#a_D97706)"/>
+  <rect x="218.872" y="344.8" width="156.256" height="15.2" rx="4" fill="#FFFBEB" opacity="0.96"/>
+  <text x="297" y="355" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.2" font-weight="600" fill="#D97706" text-anchor="middle">200 OK · New JWT + same UUID</text>
+</svg>

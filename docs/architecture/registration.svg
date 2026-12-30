@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-label="User Registration Flow">
+  <title>User Registration Flow</title>
+  <desc>Synchronous signup and token issuance, followed by asynchronous Kafka profile creation</desc>
+  <defs>
+    <marker id="a_0F766E" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0F766E"/></marker>
+    <marker id="a_7C3AED" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#7C3AED"/></marker>
+    <marker id="a_D97706" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#D97706"/></marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="418" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="34" y="38" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#0F172A" text-anchor="start">User Registration Flow</text>
+  <text x="34" y="57" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">Synchronous signup and token issuance, followed by asynchronous Kafka profile creation</text>
+  <rect x="27" y="86" width="136" height="40" rx="8" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.6"/>
+  <text x="95.0" y="110.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="middle">Client</text>
+  <line x1="95" y1="126" x2="95" y2="380" stroke="#CBD5E1" stroke-width="1.3" stroke-dasharray="4,4"/>
+  <rect x="217" y="86" width="136" height="40" rx="8" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.6"/>
+  <text x="285.0" y="110.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F766E" text-anchor="middle">AuthService</text>
+  <line x1="285" y1="126" x2="285" y2="380" stroke="#CBD5E1" stroke-width="1.3" stroke-dasharray="4,4"/>
+  <rect x="407" y="86" width="136" height="40" rx="8" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.6"/>
+  <text x="475.0" y="110.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#6D28D9" text-anchor="middle">Auth DB</text>
+  <line x1="475" y1="126" x2="475" y2="380" stroke="#CBD5E1" stroke-width="1.3" stroke-dasharray="4,4"/>
+  <rect x="587" y="86" width="136" height="40" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="1.6"/>
+  <text x="655.0" y="110.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#B45309" text-anchor="middle">Kafka</text>
+  <line x1="655" y1="126" x2="655" y2="380" stroke="#CBD5E1" stroke-width="1.3" stroke-dasharray="4,4"/>
+  <rect x="767" y="86" width="136" height="40" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="835.0" y="110.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1D4ED8" text-anchor="middle">UserService &amp; DB</text>
+  <line x1="835" y1="126" x2="835" y2="380" stroke="#CBD5E1" stroke-width="1.3" stroke-dasharray="4,4"/>
+  <path d="M 95,164 L 285,164" fill="none" stroke="#0F766E" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a_0F766E)"/>
+  <rect x="122.17599999999999" y="146.4" width="135.64800000000002" height="15.6" rx="4" fill="#FFFFFF" opacity="0.96"/>
+  <text x="190.0" y="157" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.6" font-weight="600" fill="#0F766E" text-anchor="middle">1. POST /auth/v1/signup</text>
+  <path d="M 285,206 L 475,206" fill="none" stroke="#7C3AED" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a_7C3AED)"/>
+  <rect x="298.736" y="188.4" width="162.52800000000002" height="15.6" rx="4" fill="#FFFFFF" opacity="0.96"/>
+  <text x="380.0" y="199" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.6" font-weight="600" fill="#7C3AED" text-anchor="middle">2. Hash password &amp; save user</text>
+  <path d="M 285,248 L 655,248" fill="none" stroke="#D97706" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a_D97706)"/>
+  <rect x="377.984" y="230.4" width="184.032" height="15.6" rx="4" fill="#FFFFFF" opacity="0.96"/>
+  <text x="470.0" y="241" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.6" font-weight="600" fill="#D97706" text-anchor="middle">3. Publish 5-field UserInfoEvent</text>
+  <path d="M 285,290 L 475,290" fill="none" stroke="#7C3AED" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a_7C3AED)"/>
+  <rect x="293.36" y="272.4" width="173.28" height="15.6" rx="4" fill="#FFFFFF" opacity="0.96"/>
+  <text x="380.0" y="283" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.6" font-weight="600" fill="#7C3AED" text-anchor="middle">4. Save refresh UUID (100 min)</text>
+  <path d="M 285,330 L 95,330" fill="none" stroke="#0F766E" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,4" marker-end="url(#a_0F766E)"/>
+  <rect x="100.672" y="312.4" width="178.656" height="15.6" rx="4" fill="#FFFFFF" opacity="0.96"/>
+  <text x="190.0" y="323" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.6" font-weight="600" fill="#0F766E" text-anchor="middle">5. 200 OK · JWT + UUID + userId</text>
+  <path d="M 655,368 L 835,368" fill="none" stroke="#D97706" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,4" marker-end="url(#a_D97706)"/>
+  <rect x="666.424" y="350.4" width="157.15200000000002" height="15.6" rx="4" fill="#FFFFFF" opacity="0.96"/>
+  <text x="745.0" y="361" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.6" font-weight="600" fill="#D97706" text-anchor="middle">6. Consume &amp; upsert profile</text>
+  <line x1="36" y1="348" x2="924" y2="348" stroke="#F59E0B" stroke-width="1" stroke-dasharray="5,4" opacity="0.6"/>
+  <text x="38" y="364" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#B45309" text-anchor="start">ASYNC</text>
+</svg>

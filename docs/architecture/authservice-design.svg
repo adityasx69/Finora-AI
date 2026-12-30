@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" width="960" height="350" role="img" aria-label="AuthService — Internal Design">
+  <title>AuthService — Internal Design</title>
+  <desc>Request flow through Spring Security, controllers, services, and persistence/Kafka adapters</desc>
+  <defs>
+    <marker id="a_0F766E" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0F766E"/></marker>
+    <marker id="a_7C3AED" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#7C3AED"/></marker>
+    <marker id="a_D97706" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#D97706"/></marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="348" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="34" y="38" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#0F172A" text-anchor="start">AuthService — Internal Design</text>
+  <text x="34" y="57" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">Request flow through Spring Security, controllers, services, and persistence/Kafka adapters</text>
+  <rect x="36" y="118" width="174" height="170" rx="12" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.6"/>
+  <text x="123.0" y="191.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F766E" text-anchor="middle">Security Filter</text>
+  <text x="123.0" y="209.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.3" font-weight="400" fill="#475569" text-anchor="middle">JwtAuthFilter</text>
+  <text x="123.0" y="225.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#64748B" text-anchor="middle">BCrypt · Stateless</text>
+  <rect x="252" y="118" width="184" height="76" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.6"/>
+  <text x="344.0" y="152.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F766E" text-anchor="middle">AuthController</text>
+  <text x="344.0" y="170.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">/signup · /ping · /health</text>
+  <rect x="252" y="212" width="184" height="76" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.6"/>
+  <text x="344.0" y="246.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F766E" text-anchor="middle">TokenController</text>
+  <text x="344.0" y="264.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">/login · /refreshToken</text>
+  <rect x="478" y="118" width="198" height="76" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.6"/>
+  <text x="577.0" y="152.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F766E" text-anchor="middle">UserDetailsServiceImpl</text>
+  <text x="577.0" y="170.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">Signup &amp; User Lookup</text>
+  <rect x="478" y="212" width="198" height="76" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.6"/>
+  <text x="577.0" y="246.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F766E" text-anchor="middle">Token Services</text>
+  <text x="577.0" y="264.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">JwtService · RefreshSvc</text>
+  <path d="M 724,121 L 724,187 A 98.0,9 0 0 0 920,187 L 920,121 Z" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.6"/>
+  <ellipse cx="822.0" cy="121" rx="98.0" ry="9" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.6"/>
+  <text x="822.0" y="159.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#6D28D9" text-anchor="middle">MySQL: authservice</text>
+  <text x="822.0" y="175.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#475569" text-anchor="middle">Users · Roles · Tokens</text>
+  <rect x="724" y="216" width="196" height="72" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="1.6"/>
+  <text x="822.0" y="248.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#B45309" text-anchor="middle">UserInfoProducer</text>
+  <text x="822.0" y="266.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">Kafka: user_service</text>
+  <path d="M 210,156 L 252,156" fill="none" stroke="#0F766E" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a_0F766E)"/>
+  <path d="M 210,250 L 252,250" fill="none" stroke="#0F766E" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a_0F766E)"/>
+  <path d="M 436,156 L 478,156" fill="none" stroke="#0F766E" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a_0F766E)"/>
+  <path d="M 436,250 L 478,250" fill="none" stroke="#0F766E" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a_0F766E)"/>
+  <path d="M 676,156 L 724,156" fill="none" stroke="#7C3AED" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a_7C3AED)"/>
+  <path d="M 676,178 L 700,178 L 700,252 L 724,252" fill="none" stroke="#D97706" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a_D97706)"/>
+  <path d="M 676,232 L 700,232 L 700,172 L 724,172" fill="none" stroke="#7C3AED" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a_7C3AED)"/>
+</svg>

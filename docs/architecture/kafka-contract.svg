@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img" aria-label="Kafka Event Contract">
+  <title>Kafka Event Contract</title>
+  <desc>UserInfoEvent publishes 5 snake_case fields to user_service (credentials &amp; roles excluded)</desc>
+  <defs>
+    <marker id="a_D97706" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#D97706"/></marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="318" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="34" y="38" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#0F172A" text-anchor="start">Kafka Event Contract</text>
+  <text x="34" y="57" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">UserInfoEvent publishes 5 snake_case fields to user_service (credentials &amp; roles excluded)</text>
+  <rect x="36" y="116" width="230" height="138" rx="12" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.6"/>
+  <text x="151.0" y="173.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F766E" text-anchor="middle">AuthService Producer</text>
+  <text x="151.0" y="191.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.3" font-weight="400" fill="#475569" text-anchor="middle">UserInfoSerializer</text>
+  <text x="151.0" y="207.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#64748B" text-anchor="middle">Sends UserInfoEvent JSON</text>
+  <rect x="326" y="98" width="308" height="174" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="1.6"/>
+  <text x="480.0" y="173.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#B45309" text-anchor="middle">Topic: user_service</text>
+  <text x="480.0" y="191.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.3" font-weight="400" fill="#475569" text-anchor="middle">{ user_id, first_name, last_name,</text>
+  <text x="480.0" y="207.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.8" font-weight="400" fill="#64748B" text-anchor="middle">  email, phone_number }</text>
+  <rect x="694" y="116" width="230" height="138" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="809.0" y="173.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1D4ED8" text-anchor="middle">UserService Consumer</text>
+  <text x="809.0" y="191.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.3" font-weight="400" fill="#475569" text-anchor="middle">UserInfoDeserializer</text>
+  <text x="809.0" y="207.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#64748B" text-anchor="middle">group: userinfo-consumer-group</text>
+  <path d="M 266,185 L 326,185" fill="none" stroke="#D97706" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a_D97706)"/>
+  <rect x="279.36" y="164.5" width="33.28" height="15.5" rx="4" fill="#FFFFFF" opacity="0.96"/>
+  <text x="296" y="175" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#D97706" text-anchor="middle">JSON</text>
+  <path d="M 634,185 L 694,185" fill="none" stroke="#D97706" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a_D97706)"/>
+  <rect x="647.36" y="164.5" width="33.28" height="15.5" rx="4" fill="#FFFFFF" opacity="0.96"/>
+  <text x="664" y="175" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#D97706" text-anchor="middle">poll</text>
+</svg>
