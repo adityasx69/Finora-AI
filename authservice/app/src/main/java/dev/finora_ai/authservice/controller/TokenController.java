@@ -4,20 +4,22 @@ import dev.finora_ai.authservice.entities.RefreshToken;
 import dev.finora_ai.authservice.request.AuthRequestDTO;
 import dev.finora_ai.authservice.request.RefreshTokenRequestDTO;
 import dev.finora_ai.authservice.response.JwtResponseDTO;
-import dev.finora_ai.authservice.services.JwtService;
-import dev.finora_ai.authservice.services.RefreshTokenService;
+import dev.finora_ai.authservice.service.JwtService;
+import dev.finora_ai.authservice.service.RefreshTokenService;
+import dev.finora_ai.authservice.service.UserDetailsServiceImpl;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.authentication.AuthenticationManager;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
 import org.springframework.security.core.Authentication;
-import org.springframework.security.core.userdetails.UsernameNotFoundException;
-import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RestController;
 
-@org.springframework.web.bind.annotation.RestController
+import java.util.Objects;
+
+@RestController
 public class TokenController
 {
 
@@ -28,6 +30,9 @@ public class TokenController
     private RefreshTokenService refreshTokenService;
 
     @Autowired
+    private UserDetailsServiceImpl userDetailsService;
+
+    @Autowired
     private JwtService jwtService;
 
     @PostMapping("auth/v1/login")
@@ -35,14 +40,16 @@ public class TokenController
         Authentication authentication = authenticationManager.authenticate(new UsernamePasswordAuthenticationToken(authRequestDTO.getUsername(), authRequestDTO.getPassword()));
         if(authentication.isAuthenticated()){
             RefreshToken refreshToken = refreshTokenService.createRefreshToken(authRequestDTO.getUsername());
-            return new ResponseEntity<>(JwtResponseDTO.builder()
-                    .accessToken(jwtService.GenerateToken(authRequestDTO.getUsername()))
-                    .token(refreshToken.getToken())
-                    .build(), HttpStatus.OK);
+            String userId = userDetailsService.getUserByUsername(authRequestDTO.getUsername());
 
-        } else {
-            return new ResponseEntity<>("Exception in User Service", HttpStatus.INTERNAL_SERVER_ERROR);
+            if(Objects.nonNull(userId) && Objects.nonNull(refreshToken)){
+                return new ResponseEntity<>(JwtResponseDTO.builder()
+                        .accessToken(jwtService.GenerateToken(authRequestDTO.getUsername()))
+                        .token(refreshToken.getToken())
+                        .build(), HttpStatus.OK);
+            }
         }
+        return new ResponseEntity<>("Exception in User Service", HttpStatus.INTERNAL_SERVER_ERROR);
     }
 
     @PostMapping("auth/v1/refreshToken")

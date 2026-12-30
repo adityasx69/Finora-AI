@@ -1,7 +1,7 @@
 package dev.finora_ai.authservice.auth;
 
-import dev.finora_ai.authservice.services.JwtService;
-import dev.finora_ai.authservice.services.UserDetailsServiceImpl;
+import dev.finora_ai.authservice.service.JwtService;
+import dev.finora_ai.authservice.service.UserDetailsServiceImpl;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;
