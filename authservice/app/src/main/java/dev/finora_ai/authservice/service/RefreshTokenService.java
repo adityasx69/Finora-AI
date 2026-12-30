@@ -1,4 +1,4 @@
-package dev.finora_ai.authservice.services;
+package dev.finora_ai.authservice.service;
 
 import dev.finora_ai.authservice.entities.RefreshToken;
 import dev.finora_ai.authservice.entities.UserInfo;
@@ -25,7 +25,7 @@ public class RefreshTokenService {
         RefreshToken refreshToken = RefreshToken.builder()
                     .userInfo(userInfoExtracted)
                     .token(UUID.randomUUID().toString())
-                    .expiryDate(Instant.now().plusMillis(600000))
+                    .expiryDate(Instant.now().plusMillis(6000000))
                     .build();
         return refreshTokenRepository.save(refreshToken);
     }
@@ -37,7 +37,7 @@ public class RefreshTokenService {
     public RefreshToken verifyExpiration(RefreshToken token){
         if(token.getExpiryDate().compareTo(Instant.now())<0){
             refreshTokenRepository.delete(token);
-            throw new RuntimeException("Refresh token is expired. Please make a new login..!");
+            throw new RuntimeException(token.getToken() + " Refresh token is expired. Please make a new login..!");
         }
         return token;
     }

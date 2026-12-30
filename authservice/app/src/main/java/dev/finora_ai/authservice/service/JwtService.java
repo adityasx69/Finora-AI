@@ -1,4 +1,4 @@
-package dev.finora_ai.authservice.services;
+package dev.finora_ai.authservice.service;
 
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.Jwts;
@@ -20,6 +20,9 @@ public class JwtService {
 
     @org.springframework.beans.factory.annotation.Value("${JWT_SECRET}")
     private String SECRET;
+
+    @org.springframework.beans.factory.annotation.Value("${JWT_EXPIRATION_MS:6000000}")
+    private long jwtExpirationMs;
 
     public String extractUsername(String token) {
         return extractClaim(token, Claims::getSubject);
@@ -66,7 +69,7 @@ public class JwtService {
                 .setClaims(claims)
                 .setSubject(username)
                 .setIssuedAt(new Date(System.currentTimeMillis()))
-                .setExpiration(new Date(System.currentTimeMillis()+1000*60*1))
+                .setExpiration(new Date(System.currentTimeMillis() + jwtExpirationMs))
                 .signWith(getSignKey(), SignatureAlgorithm.HS256).compact();
     }
 

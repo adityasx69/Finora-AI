@@ -1,12 +1,12 @@
-package dev.finora_ai.authservice.services;
+package dev.finora_ai.authservice.service;
 
 import dev.finora_ai.authservice.entities.UserInfo;
+import dev.finora_ai.authservice.eventProducer.UserInfoEvent;
 import dev.finora_ai.authservice.eventProducer.UserInfoProducer;
 import dev.finora_ai.authservice.model.UserInfoDto;
 import dev.finora_ai.authservice.repository.UserRepository;
 import lombok.AllArgsConstructor;
 import lombok.Data;
-import lombok.NoArgsConstructor;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -18,6 +18,7 @@ import org.springframework.stereotype.Component;
 
 import java.util.HashSet;
 import java.util.Objects;
+import java.util.Optional;
 import java.util.UUID;
 
 @Component
@@ -56,21 +57,30 @@ public class UserDetailsServiceImpl implements UserDetailsService
         return userRepository.findByUsername(userInfoDto.getUsername());
     }
 
-    public Boolean signupUser(UserInfoDto userInfoDto){
-        if (userInfoDto.getUsername() == null || userInfoDto.getPassword() == null || userInfoDto.getFirstName() == null || userInfoDto.getLastName() == null || userInfoDto.getPhoneNumber() == null || userInfoDto.getEmail() == null) {
-            throw new IllegalArgumentException("Required signup fields are missing");
-        }
-
+    public String signupUser(UserInfoDto userInfoDto){
+        // ValidationUtil.validateUserAttributes(userInfoDto);
         userInfoDto.setPassword(passwordEncoder.encode(userInfoDto.getPassword()));
         if(Objects.nonNull(checkIfUserAlreadyExist(userInfoDto))){
-            return false;
+            return null;
         }
         String userId = UUID.randomUUID().toString();
         UserInfo userInfo = new UserInfo(userId, userInfoDto.getUsername(), userInfoDto.getPassword(), new HashSet<>());
         userRepository.save(userInfo);
         // pushEventToQueue
-        userInfoDto.setUserId(userId);
-        userInfoProducer.sendEventToKafka(userInfoDto);
-        return true;
+        userInfoProducer.sendEventToKafka(userInfoEventToPublish(userInfoDto, userId));
+        return userId;
+    }
+
+    public String getUserByUsername(String userName){
+        return Optional.ofNullable(userRepository.findByUsername(userName)).map(UserInfo::getUserId).orElse(null);
+    }
+
+    private UserInfoEvent userInfoEventToPublish(UserInfoDto userInfoDto, String userId){
+        return UserInfoEvent.builder()
+                .userId(userId)
+                .firstName(userInfoDto.getFirstName())
+                .lastName(userInfoDto.getLastName())
+                .email(userInfoDto.getEmail())
+                .phoneNumber(userInfoDto.getPhoneNumber()).build();
     }
 }

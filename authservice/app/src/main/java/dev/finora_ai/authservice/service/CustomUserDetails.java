@@ -1,4 +1,4 @@
-package dev.finora_ai.authservice.services;
+package dev.finora_ai.authservice.service;
 
 import dev.finora_ai.authservice.entities.UserInfo;
 import dev.finora_ai.authservice.entities.UserRole;
